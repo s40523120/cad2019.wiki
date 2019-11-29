@@ -1,6 +1,6 @@
 git clone --recurse-submodules https://github.com/s40523120/cad2019 
 
-#or
+# or
 
 git clone https://github.com/s40523120/cad2019 
 
